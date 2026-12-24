@@ -1,0 +1,17 @@
+# Experiment 3 of Li, Qiu and Kong, AIChE Journal (2026) e70777, doi:10.1002/aic.70777
+# Crystals in the images of the vessel, medians over twelve intervals from the first image with 50 crystals
+# d32 is the diameter of the circle of equal area; the count is over the largest of the twelve medians,
+# 212 crystals in an image. The detector counts 300 crystals in an image at the most.
+# t [s], d32 [um], scale of d32 [um], count, scale of the count, images in the interval, images with 300 crystals
+15671.99 305.401 150.255 0.56604 0.32170 1446 0
+17117.08 436.306 150.255 1.00000 0.30297 1445 0
+18562.16 556.103 150.255 0.90566 0.30297 1445 0
+20007.25 646.714 150.255 0.81132 0.30297 1445 0
+21452.33 714.009 150.255 0.76415 0.30297 1445 0
+22897.41 759.488 150.255 0.72170 0.30297 1445 0
+24342.50 789.535 150.255 0.70283 0.30297 1445 0
+25787.58 821.932 150.255 0.67453 0.30297 1445 0
+27232.67 819.977 150.255 0.67925 0.30297 1445 0
+28677.75 810.464 150.255 0.68396 0.30297 1445 0
+30122.83 811.048 150.255 0.68396 0.30297 1445 0
+31567.92 802.044 150.255 0.68868 0.30297 1446 0

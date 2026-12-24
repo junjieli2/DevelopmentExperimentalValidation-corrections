@@ -1,0 +1,15 @@
+{
+  "experiment": 1,
+  "cooling_rate_K_per_min": 0.3,
+  "stirring_rpm": 250,
+  "seeded": false,
+  "seed_time_s": null,
+  "seed_mass_kg_per_m3": null,
+  "end_time_s": 5457,
+  "T0_K": 317.55,
+  "initial_concentration_g_per_kg_water": 151.0216,
+  "initial_concentration_kg_per_m3_solution": 142.359,
+  "images_start_s": 3797.71,
+  "images_end_s": 5457.71,
+  "used_in_refit": false
+}

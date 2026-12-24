@@ -1,0 +1,7 @@
+# Results of the cases
+cases/*/postProcessing/
+cases/*/log.*
+cases/*/constant/polyMesh/
+cases/*/[1-9]*/
+cases/*/system/beforeSeeds
+__pycache__/
